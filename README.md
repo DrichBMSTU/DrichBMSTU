@@ -11,7 +11,7 @@ I'm interested in **scientific machine learning and engineering data science**, 
 
 I used about 1.27 million flight-test samples to estimate the bending moment at one wing section. To prevent data leakage, I kept each group of recordings entirely in the training or test set.
 
-Across four held-out groups, Yandex's [CatBoost](https://catboost.ai/) reduced mean RMSE by **54.1%** compared with ridge regression. At the instant of the measured peak, it underestimated the bending moment in all four groups.
+Across four held-out groups, CatBoost reduced mean RMSE by **54.1%** compared with ridge regression. At the instant of the measured peak, it underestimated the bending moment in all four groups.
 
 [![CatBoost had lower RMSE than ridge regression in every test group. Its errors at the measured peaks were −1.01%, −8.28%, −0.53% and −4.95% of the reference moment.](assets/wing-loads.png)](https://github.com/DrichBMSTU/wing-loads-reconstruction/blob/main/study/results.json)
 
@@ -30,7 +30,8 @@ I co-authored *Capabilities of the VGU-4 High-Frequency Induction Plasmatron for
 **Bauman Moscow State Technical University** · 2024  
 Specialist Diploma with Honors in Design, Manufacture and Operation of Rockets and Rocket-Space Systems. Unweighted average grade of **4.85/5** across 52 graded entries.
 
-**Yandex Practicum** · Data Science, extended program · Expected March 2027
+**Yandex Practicum** · Expected March 2027<br>
+I'm completing the extended Data Science program offered by Yandex, the company that developed [CatBoost](https://catboost.ai/).
 
 **Engineering** · IMAD, Simcenter Amesim, Mathcad  
 **Data science** · Python, pandas, scikit-learn, CatBoost, PostgreSQL
