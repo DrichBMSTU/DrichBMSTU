@@ -11,9 +11,9 @@ I'm interested in **scientific machine learning and engineering data science**, 
 
 I used about 1.27 million flight-test samples to estimate the bending moment at one wing section. To prevent data leakage, I kept each group of recordings entirely in the training or test set.
 
-Across four held-out groups, CatBoost reduced mean RMSE by **54.1%** compared with ridge regression. At the instant of the measured peak, it underestimated the bending moment in all four groups.
+Across four held-out groups, CatBoost reduced mean RMSE by **54.1%** compared with ridge regression. At the instant of peak load, CatBoost underestimated the bending moment in all four groups. The shortfall averaged **2.55%** of each group's measured maximum and reached **5.49%** in group B.
 
-[![CatBoost had lower RMSE than ridge regression in every test group. Its errors at the measured peaks were −1.01%, −8.28%, −0.53% and −4.95% of the reference moment.](assets/wing-loads.png)](https://github.com/DrichBMSTU/wing-loads-reconstruction/blob/main/study/results.json)
+[![CatBoost had lower RMSE than ridge regression in every test group. Errors at the measured peak as a percentage of each group's measured maximum were −0.90% in A, −5.49% in B, −0.45% in C and −3.37% in D.](assets/wing-loads.png)](https://github.com/DrichBMSTU/wing-loads-reconstruction/blob/main/study/results.json)
 
 [Case study](https://github.com/DrichBMSTU/wing-loads-reconstruction/blob/main/case_study.ipynb) · [Python package](https://github.com/DrichBMSTU/wing-loads-reconstruction/tree/main/wingloads) · [Tests](https://github.com/DrichBMSTU/wing-loads-reconstruction/tree/main/tests) · [Run the demo with synthetic data](https://github.com/DrichBMSTU/wing-loads-reconstruction#reproduce-the-analysis)
 
